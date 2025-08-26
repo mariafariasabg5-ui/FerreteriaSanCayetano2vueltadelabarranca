@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferretería y Bulonería San Cayetano 2 - Vuelta de la Barranca, Santiago del Estero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .category-icon {
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+        
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        
+        .map-container {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .product-image {
+            height: 200px;
+            object-fit: cover;
+            width: 100%;
+        }
+        
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 25px;
+            right: 25px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center">
+                    <div class="w-12 h-12 bg-gradient-to-r from-orange-500 to-orange-700 rounded-lg flex items-center justify-center text-white font-bold text-xl">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <span class="ml-3 text-xl font-semibold text-gray-800">San Cayetano 2</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-gray-600 hover:text-orange-600 transition-colors">Inicio</a>
+                    <a href="#categorias" class="text-gray-600 hover:text-orange-600 transition-colors">Categorías</a>
+                    <a href="#productos" class="text-gray-600 hover:text-orange-600 transition-colors">Productos</a>
+                    <a href="#nosotros" class="text-gray-600 hover:text-orange-600 transition-colors">Nosotros</a>
+                    <a href="#contacto" class="text-gray-600 hover:text-orange-600 transition-colors">Contacto</a>
+                </div>
+                
+                <div class="flex items-center space-x-4">
+                    <a href="tel:+543855186568" class="hidden md:flex items-center text-gray-700 hover:text-orange-600">
+                        <i class="fas fa-phone mr-2"></i>
+                        <span class="text-sm">Llamar ahora</span>
+                    </a>
+                    <button class="md:hidden text-gray-600">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient text-white py-16 md:py-24">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Ferretería y Bulonería San Cayetano 2</h1>
+                    <p class="text-xl mb-8">Todo para tu hogar y proyectos en Vuelta de la Barranca, Santiago del Estero</p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contacto" class="bg-white text-orange-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                            <i class="fas fa-map-marker-alt mr-2"></i>Visítanos
+                        </a>
+                        <a href="https://wa.me/543855186568" class="border-2 border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-orange-600 transition-colors">
+                            <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 animate-float">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/91be31e3-b420-45b2-bbb9-a0edb3015301.png" alt="Fachada de la Ferretería San Cayetano 2 en Vuelta de la Barranca, Santiago del Estero, mostrando el local con productos de ferretería y herramientas en exhibición" class="rounded-xl shadow-2xl" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorías Section -->
+    <section id="categorias" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Nuestras Categorías</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Encuentra todo lo que necesitas para tus proyectos en nuestras amplias categorías de productos</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Electricidad -->
+                <div class="bg-gray-50 p-6 rounded-xl card-hover text-center">
+                    <div class="category-icon bg-blue-100 text-blue-600 mx-auto">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Electricidad</h3>
+                    <p class="text-gray-600">Cables, interruptores, tomacorrientes y luminarias</p>
+                </div>
+                
+                <!-- Herramientas -->
+                <div class="bg-gray-50 p-6 rounded-xl card-hover text-center">
+                    <div class="category-icon bg-orange-100 text-orange-600 mx-auto">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Herramientas</h3>
+                    <p class="text-gray-600">Herramientas manuales y eléctricas para todos los proyectos</p>
+                </div>
+                
+                <!-- Jardín -->
+                <div class="bg-gray-50 p-6 rounded-xl card-hover text-center">
+                    <div class="category-icon bg-green-100 text-green-600 mx-auto">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Jardín y Exteriores</h3>
+                    <p class="text-gray-600">Desmalezadoras, pastillas de cloro, clarificante y saca hojas</p>
+                </div>
+                
+                <!-- Bulonería -->
+                <div class="bg-gray-50 p-6 rounded-xl card-hover text-center">
+                    <div class="category-icon bg-gray-200 text-gray-700 mx-auto">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Bulonería</h3>
+                    <p class="text-gray-600">Tornillos, tuercas, arandelas y accesorios de ferretería</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Destacados -->
+    <section id="productos" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Productos Destacados</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Los productos más buscados por nuestros clientes de Vuelta de la Barranca y alrededores</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Producto 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d326cdb8-5f06-4243-a516-46db3d4c13bb.png" alt="Desmalezadora profesional a gasolina marca reconocida, ideal para mantenimiento de jardines y terrenos extensos" class="product-image" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Desmalezadora Profesional</h3>
+                        <p class="text-gray-600 mb-4">Potente motor 52cc, ideal para mantenimiento de jardines</p>
+                    </div>
+                </div>
+                
+                <!-- Producto 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/5da9f490-e102-441b-ba9b-c795e22f14b9.png" alt="Kit completo de herramientas eléctricas profesionales incluyendo taladro, amoladora y sierra circular" class="product-image" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Kit Herramientas Eléctricas</h3>
+                        <p class="text-gray-600 mb-4">Combo profesional 5 piezas con maletín</p>
+                    </div>
+                </div>
+                
+                <!-- Producto 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-md card-hover">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/438fef33-926f-468d-a97e-32bf4db187aa.png" alt="Pastillas de cloro para piletas y limpieza, presentación en envase sellado de 1kg" class="product-image" />
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">Pastillas de Cloro</h3>
+                        <p class="text-gray-600 mb-4">Ideal para el mantenimiento de piletas y limpieza</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contacto" class="inline-block bg-orange-500 text-white px-8 py-3 rounded-lg font-semibold hover:bg-orange-600 transition-colors">
+                    <i class="fas fa-store mr-2"></i>Ver todos los productos
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Nosotros -->
+    <section id="nosotros" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/96537084-4a4e-428e-a8bf-31ac9f6b9a1c.png" alt="Interior de la Ferretería San Cayetano 2 mostrando pasillos organizados con estantes llenos de productos de ferretería, herramientas colgadas y mostradores de atención al cliente" class="rounded-xl shadow-lg" />
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6">Sobre Ferretería y Bulonería San Cayetano 2</h2>
+                    <p class="text-gray-600 mb-4">
+                        Estamos ubicados en Vuelta de la Barranca, Santiago del Estero. Somos tu ferretería de confianza para todos los proyectos del hogar.
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        Contamos con un amplio stock de productos de electricidad, herramientas, bulonería y todo lo que necesites para tus proyectos. Nuestro personal capacitado te asesorará para encontrar exactamente lo que buscas.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-check text-orange-600"></i>
+                            </div>
+                            <span class="font-semibold">Atención personalizada</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4">
+                                <i class="fas fa-clock text-orange-600"></i>
+                            </div>
+                            <span class="font-semibold">Horario Corrido</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto y Ubicación -->
+    <section id="contacto" class="py-16 bg-gray-900 text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Visítanos en Vuelta de la Barranca</h2>
+                <p class="text-gray-300 max-w-2xl mx-auto">Estamos aquí para ayudarte con todos tus proyectos</p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2">
+                    <div class="bg-gray-800 p-8 rounded-xl">
+                        <h3 class="text-2xl font-semibold mb-6">Información de Contacto</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Dirección</h4>
+                                    <p class="text-gray-300">Camino al Vivero, a 100 m de Independencia Prolongación<br>Vuelta de la Barranca, Santiago del Estero</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Teléfono</h4>
+                                    <p class="text-gray-300">+54 9 3855 186568</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Horario de Atención</h4>
+                                    <p class="text-gray-300">
+                                        Lunes a Sábado: 8:00 - 18:00
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-10 h-10 bg-orange-500 rounded-full flex items-center justify-center mr-4 mt-1">
+                                    <i class="fab fa-whatsapp"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">WhatsApp</h4>
+                                    <p class="text-gray-300">+54 9 3855 186568</p>
+                                    <a href="https://wa.me/543855186568" class="inline-block mt-2 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                                        <i class="fab fa-whatsapp mr-2"></i>Escribinos por WhatsApp
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="map-container">
+                        <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1a7480c8-4857-40e0-ab5b-724c5d4e4a1e.png" alt="Mapa de ubicación de la Ferretería San Cayetano 2 en Vuelta de la Barranca, Santiago del Estero, mostrando la ubicación exacta en Camino al Vivero cerca de Independencia Prolongación" class="w-full h-full object-cover" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-10 h-10 bg-orange-500 rounded-lg flex items-center justify-center text-white font-bold text-xl mr-3">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <span class="text-xl font-semibold">San Cayetano 2</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Tu ferretería de confianza en Vuelta de la Barranca, Santiago del Estero. Todo para tu hogar y proyectos.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-orange-500 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-orange-500 transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/543855186568" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-orange-500 transition-colors">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Enlaces Rápidos</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#inicio" class="text-gray-400 hover:text-white transition-colors">Inicio</a></li>
+                        <li><a href="#categorias" class="text-gray-400 hover:text-white transition-colors">Categorías</a></li>
+                        <li><a href="#productos" class="text-gray-400 hover:text-white transition-colors">Productos</a></li>
+                        <li><a href="#nosotros" class="text-gray-400 hover:text-white transition-colors">Sobre Nosotros</a></li>
+                        <li><a href="#contacto" class="text-gray-400 hover:text-white transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">Categorías</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Electricidad</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Herramientas</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Jardín y Exteriores</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Bulonería</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Fontanería</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Pinturas</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2024 Ferretería y Bulonería San Cayetano 2. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/543855186568" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle (simple implementation)
+        document.querySelector('button').addEventListener('click', function() {
+            alert('Menú móvil - En una implementación real aquí se mostraría el menú desplegable');
+        });
+    </script>
+</body>
+</html>
+
